@@ -5,12 +5,12 @@ from geometry_msgs.msg import Twist
 
 print("test_move :: START...")
 
-def infiniteTalk():
+def infiniteTalkMove():
     # Initialize ROS node with ROS client
     rclpy.init()
     aNode= Node( "nodetest_move" )
 
-    talker= ROSTalker()
+    talker= ROSTalkerMove()
     talker.initializeROSNode( aNode )
 
     # Start infinite loop
@@ -20,13 +20,13 @@ def infiniteTalk():
     aNode.destroy_node()
     rclpy.shutdown()
 
-class ROSTalker:
+class ROSTalkerMove:
 
     def __init__(self):
         self._i = 0
 
     def initializeROSNode(self, rosNode):
-        self._publisher= rosNode.create_publisher( String, 'testMoveTopic', 10 )
+        self._publisher= rosNode.create_publisher( Twist, 'testMoveTopic', 10 )
         self._timer = rosNode.create_timer(1.0, self.timer_callback)
         return self
 
@@ -38,4 +38,4 @@ class ROSTalker:
 
 # Execute the function.
 if __name__ == "__main__":
-    infiniteTalk()
+    infiniteTalkMove()

@@ -2,7 +2,7 @@
 
 import rclpy
 from rclpy.node import Node
-from std_msgs.msg import String
+from std_msgs.msg import Twist
 
 def listen_move():
     # Initialize ROS node with ROS client
@@ -23,7 +23,7 @@ class ROSListener_move():
     def initializeROSNode(self, rosNode):
         self._logger= rosNode.get_logger()
         self._subscription= rosNode.create_subscription(
-            String, 'testMoveTopic',
+            Twist, 'testMoveTopic',
             self.listener_move_callback, 10
         )
 
