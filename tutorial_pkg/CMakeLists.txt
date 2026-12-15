@@ -29,7 +29,7 @@ ament_package()
 # Python scripts
 install( PROGRAMS scripts/talker DESTINATION lib/${PROJECT_NAME} )
 install( PROGRAMS scripts/listener DESTINATION lib/${PROJECT_NAME} )
-install( PROGRAMS scripts/test_move DESTINATION lib/${PROJECT_NAME} )
+install( PROGRAMS scripts/coregraphy DESTINATION lib/${PROJECT_NAME} )
 
 # Install resource files.
 install(DIRECTORY

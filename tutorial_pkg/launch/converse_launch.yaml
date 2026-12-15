@@ -10,5 +10,5 @@ launch:
     #    exec: "rviz2"
     - node:
         pkg: "tutorial_pkg"
-        exec: "test_move"
+        exec: "coregraphy"
     
