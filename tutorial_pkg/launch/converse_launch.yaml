@@ -1,0 +1,14 @@
+launch:
+    - node:
+        pkg: "tutorial_pkg"
+        exec: "talker"
+    - node:
+        pkg: "tutorial_pkg"
+        exec: "listener"
+    #- node:
+    #    pkg: "rviz2"
+    #    exec: "rviz2"
+    - node:
+        pkg: "tutorial_pkg"
+        exec: "test_move"
+    
