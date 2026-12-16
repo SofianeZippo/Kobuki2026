@@ -1,10 +1,10 @@
 launch:
-    - node:
-        pkg: "tutorial_pkg"
-        exec: "talker"
-    - node:
-        pkg: "tutorial_pkg"
-        exec: "listener"
+    #- node:
+    #    pkg: "tutorial_pkg"
+    #    exec: "talker"
+    #- node:
+    #    pkg: "tutorial_pkg"
+    #    exec: "listener"
     #- node:
     #    pkg: "rviz2"
     #    exec: "rviz2"

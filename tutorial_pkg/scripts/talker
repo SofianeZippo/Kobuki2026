@@ -24,6 +24,7 @@ class ROSTalker:
     def __init__(self):
         self._i = 0
 
+
     def initializeROSNode(self, rosNode):
         self._publisher= rosNode.create_publisher( String, 'testTopic', 10 )
         self._timer = rosNode.create_timer(0.5, self.timer_callback)
@@ -31,7 +32,7 @@ class ROSTalker:
 
     def timer_callback(self):
         msg = String()
-        msg.data = 'Hello World: %d' % self._i
+        msg.data = 'Hello World: %d \n Here is the message to broadcast: ' % self._i
         self._publisher.publish(msg)
         self._i += 1
 
