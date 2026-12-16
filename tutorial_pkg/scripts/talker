@@ -12,9 +12,6 @@ def infiniteTalk():
     talker= ROSTalker()
     talker.initializeROSNode( aNode )
 
-    # Creation du parametre pour la 2e partie du message
-    
-
     # Start infinite loop
     rclpy.spin(aNode)
 

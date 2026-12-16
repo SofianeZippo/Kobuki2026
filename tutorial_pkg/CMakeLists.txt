@@ -32,6 +32,7 @@ install( PROGRAMS scripts/listener DESTINATION lib/${PROJECT_NAME} )
 install( PROGRAMS scripts/coregraphy DESTINATION lib/${PROJECT_NAME} )
 install( PROGRAMS scripts/one_param_node DESTINATION lib/${PROJECT_NAME} )
 install( PROGRAMS scripts/chore_param DESTINATION lib/${PROJECT_NAME} )
+install( PROGRAMS scripts/scan_echo DESTINATION lib/${PROJECT_NAME} )
 
 # Install resource files.
 install(DIRECTORY

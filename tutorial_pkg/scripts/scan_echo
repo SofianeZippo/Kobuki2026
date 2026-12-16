@@ -1,0 +1,21 @@
+#!/usr/bin/python3
+import rclpy
+from rclpy.node import Node
+from sensor_msgs.msg import LaserScan
+
+print("Je suis le noeud scan echo et je fonctionne")
+
+rosNode= None
+
+def scan_callback(scanMsg):
+    global rosNode
+    rosNode.get_logger().info( f"scan:\nangle_min: {scanMsg.angle_min}\nangle_max: {scanMsg.angle_max}\nangle_increment: {scanMsg.angle_increment}\nlongueur de ranges: {len(scanMsg.ranges)}" )
+
+rclpy.init()
+rosNode= Node('scan_interpreter')
+rosNode.create_subscription( LaserScan, 'scan', scan_callback, 10)
+
+rclpy.spin( rosNode )
+
+rosNode.destroy_node()
+rclpy.shutdown()
